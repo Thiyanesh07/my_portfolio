@@ -1,0 +1,29 @@
+# Robots.txt for Thiyanesh Portfolio
+# Allow all search engines to crawl the site
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://thiyanesh.github.io/sitemap.xml
+
+# Crawl-delay (optional, helps prevent server overload)
+Crawl-delay: 1
+
+# Disallow indexing of certain file types (optional)
+Disallow: /*.js$
+Disallow: /*.css$
+Disallow: /*.json$
+
+# Allow common search engines specifically
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
