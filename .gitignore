@@ -1,13 +1,40 @@
-# OS files
-.DS_Store
-Thumbs.db
+# Dependencies and build output
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
 
-# Editor files
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Deployment and local tooling
+.vercel/
+.netlify/
+.vs/
 .vscode/
 .idea/
+
+# Local regression captures
+/phase-07e1-screenshots/
+
+# Local résumé copies
+/Resume_7376242AD328.pdf
+/v1/Resume_7376242AD328.pdf
+/current/Thiyanesh_D_Resume_v1.pdf
+
+# Logs and operating-system files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
 *.swp
 *.swo
-
-# Backup files
 *~
 *.bak

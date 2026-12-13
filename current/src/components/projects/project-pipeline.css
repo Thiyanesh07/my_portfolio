@@ -1,0 +1,54 @@
+.project-architecture.architecture-pipeline {
+  container-type: inline-size;
+}
+
+.project-architecture.architecture-pipeline .architecture-canvas {
+  --pipeline-gap: 1rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  gap: var(--pipeline-gap);
+  min-height: auto;
+  padding: 1rem;
+}
+
+.project-architecture.architecture-pipeline .architecture-node {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  transform: none;
+  padding: .5rem;
+  font-size: .78rem;
+  overflow-wrap: anywhere;
+}
+
+.architecture-pipeline .architecture-node:not(:last-child)::after {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 1px;
+  height: calc(var(--pipeline-gap) + 2px);
+  background: var(--decorative);
+  pointer-events: none;
+  content: "";
+}
+
+.architecture-pipeline .architecture-node.selected::after {
+  background: var(--accent);
+}
+
+@container (min-width: 32rem) {
+  .project-architecture.architecture-pipeline .architecture-canvas {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    min-height: 16rem;
+  }
+
+  .architecture-pipeline .architecture-node:not(:last-child)::after {
+    top: 50%;
+    left: 100%;
+    width: calc(var(--pipeline-gap) + 2px);
+    height: 1px;
+  }
+}
